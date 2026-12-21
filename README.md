@@ -9,7 +9,7 @@
 Ported with the original author's permission.
 
 ## Requirements
-- Create mod
+- Create mod(sunrise)
 - Soul fire and soul campfire fan haunting needs a Create build that ships the `create:` fan catalyst tags.
 
 ## Version
