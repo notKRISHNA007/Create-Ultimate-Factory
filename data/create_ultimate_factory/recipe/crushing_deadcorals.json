@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "#create_ultimate_factory:dead_corals"
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "id": "minecraft:bone_meal",
+      "count": 3
+    },
+    {
+      "chance": 0.25,
+      "id": "minecraft:bone_meal",
+      "count": 3
+    }
+  ]
+}

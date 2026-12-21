@@ -1,0 +1,25 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    "create:copper_nugget",
+    "create:copper_nugget",
+    "create:copper_nugget",
+    "create:copper_nugget",
+    "create:copper_nugget",
+    "create:copper_nugget",
+    "create:copper_nugget",
+    "minecraft:gravel",
+    "minecraft:gravel",
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:veridium",
+      "count": 2
+    }
+  ]
+}

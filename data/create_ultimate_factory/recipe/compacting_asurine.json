@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    "create:zinc_nugget",
+    "create:zinc_nugget",
+    "create:zinc_nugget",
+    "create:zinc_nugget",
+    "minecraft:gravel",
+    "minecraft:gravel",
+    {
+      "type": "neoforge:single",
+      "amount": 100,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:asurine",
+      "count": 2
+    }
+  ]
+}

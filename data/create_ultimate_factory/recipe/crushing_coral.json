@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "#create_ultimate_factory:corals"
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "chance": 0.01,
+      "id": "minecraft:heart_of_the_sea"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+id = "create_ultimate_factory"
+name = "Create: Ultimate Factory"
+version = "3.2.0"
+description = "37 extra Create processing recipes (crushing, mixing, compacting, haunting, splashing) plus coral item tags. Port of robinfrt's addon; needs the Create mod. Fan haunting with soul fire and soul campfire needs a Create build that ships the create: fan catalyst tags."
+authors = ["robinfrt", "notKRISHNA007"]
+license = "All Rights Reserved"
+side = "both"
+api = "0.2"
+capabilities = ["registries"]

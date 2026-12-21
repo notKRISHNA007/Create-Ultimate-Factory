@@ -1,0 +1,11 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    "minecraft:charcoal"
+  ],
+  "results": [
+    {
+      "id": "minecraft:coal"
+    }
+  ]
+}

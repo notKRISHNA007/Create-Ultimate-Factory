@@ -1,0 +1,13 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    "minecraft:soul_sand"
+  ],
+  "processingTime": 125,
+  "results": [
+    {
+      "chance": 0.125,
+      "id": "minecraft:glowstone_dust"
+    }
+  ]
+}

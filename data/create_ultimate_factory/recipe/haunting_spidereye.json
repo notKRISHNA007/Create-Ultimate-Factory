@@ -1,0 +1,11 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    "minecraft:spider_eye"
+  ],
+  "results": [
+    {
+      "id": "minecraft:fermented_spider_eye"
+    }
+  ]
+}

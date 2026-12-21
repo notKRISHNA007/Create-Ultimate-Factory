@@ -1,0 +1,12 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    "minecraft:obsidian"
+  ],
+  "results": [
+    {
+      "chance": 0.125,
+      "id": "minecraft:crying_obsidian"
+    }
+  ]
+}
